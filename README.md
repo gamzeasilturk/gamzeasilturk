@@ -1,46 +1,38 @@
-<h1 align="center">🎮 Gamze Asiltürk</h1>
-<h3 align="center">✨ Passionate Game Developer from Türkiye | 🕹 Unity</h3>
+# Gamze Asiltürk
 
-###
+**Unity & VR Developer** · Computer Engineering at Manisa Celal Bayar University · Türkiye
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gamzeasilturk&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=gamzeasilturk&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+I build educational games and virtual environments in Unity. I’m especially interested in how players learn from what they see and do in a scene.
 
-###
+[LinkedIn](https://www.linkedin.com/in/gamzeasilturk) · [Email](mailto:gamzeasilturk123@gmail.com)
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=unity" height="30" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cs" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=c" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=godot" height="30" alt="godot logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flutter" height="30" alt="flutter logo"  />
-</div>
+## Selected VR projects
 
-###
+### RecycleGame
+*Unity 6 · C# · OpenXR · XR Interaction Toolkit*
 
-<div align="left">
-  <a href="https://mail:gamzeasilturk123@gmail.com/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/gamzeasilturk" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
+Players pick up waste and sort it into recycling bins across a classroom, a cafeteria and a school garden. Each choice changes the environment in real time. A misplaced item comes back for another try, while consecutive correct choices build a combo.
 
-###
+### TangraVerse
+*VR puzzle game · TÜBİTAK 2209-A*
 
-<br clear="both">
+I worked on game design and development for a virtual version of the tangram puzzle. Players combine geometric pieces to recreate a target silhouette, practicing spatial reasoning as they turn and position each piece.
 
-<img src="https://raw.githubusercontent.com/gamzeasilturk/gamzeasilturk/output/snake.svg" alt="Snake animation" />
+### Edufy Portal (ESC)
+*Unity · Environment design*
 
-###
+I designed the virtual learning space for an educational VR application. My work focused on the layout of the scene, where learners encounter educational content and how they interact with their surroundings.
+
+### Deprem
+*Unity · VR simulation*
+
+An earthquake simulation project for Manisa. The experience takes users from an introductory screen into a virtual earthquake scenario.
+
+## Software engineering
+
+| Project | Focus |
+| --- | --- |
+| **Online Bookstore** | Designed Python tests for discounts, shipping and order states using boundary values and decision tables. After fixes, all 40 pytest tests passed with 100% statement and branch coverage. |
+| **LabSafe** | Built a clickable interface prototype to explore how users move between screens during object-oriented analysis and design. |
+
+*This portfolio presents project summaries only. No source files are included here.*
